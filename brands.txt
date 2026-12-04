@@ -1,0 +1,20 @@
+Foot Korner;10
+Nike;15
+Asics;15
+Timberland;20
+Stone Island;40
+Jordan;25
+Carhartt;15
+The North Face;20
+Patagonia;20
+Ralph Lauren;10
+Lacoste;10
+Levi's;10
+New Balance;15
+Dr. Martens;20
+Stussy;15
+C.P. Company;30
+Barbour;25
+Salomon;20
+Arc'teryx;40
+Moncler;60
